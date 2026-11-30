@@ -173,6 +173,7 @@ AI APIs, large language models, and machine learning platforms.
 | ![Xai](https://img.shields.io/badge/Xai-111111?logoColor=white) **xAI Data Sharing Program** | Get $150 per month in free API credits from xAI (Grok) by opting in to share your API usage data. | Team must have spent at least $5 on API; Only team administrators can enable data sharing | [Apply](https://api.x.ai/console/billing#credits) |
 | ![You](https://img.shields.io/badge/You-111111?logoColor=white) **You.com Pro Plan Discount Offer via You.com Partnership** | You.com, in partnership with TL;DR, offers six months of discounted access to its AI-powered Pro Plan, delivering advanced summarization, transcription, and content conversion tools to boost productivity. | New users signing up through You.com partnership | [Apply](https://you.com/tldr) |
 
+| ![HOL Guard](https://img.shields.io/badge/HOL_Guard-111111?logoColor=white) **HOL Guard** | 30% off with code PROTECT-YOUR-AGENT | Open to all; free to start, code applies at signup | [Apply](https://hol.org/guard) |
 ---
 
 ## Developer Tools
