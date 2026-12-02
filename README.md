@@ -350,6 +350,7 @@ Team messaging and communication platforms.
 | -------- | ----- | ----------- | ---- |
 | ![Grammarly](https://img.shields.io/badge/Grammarly-15C39A?logo=grammarly&logoColor=white) **AWS Activate** | 12 weeks free + 25% discount on qualifying plans | Via AWS Activate offers | [Apply](https://aws.amazon.com/startups/offers) |
 | ![Slack](https://img.shields.io/badge/Slack-4A154B?logo=slack&logoColor=white) **AWS Activate** | 30% off Business+ for first year | Via AWS Activate Portfolio | [Apply](https://aws.amazon.com/startups/offers) |
+| ![Meetful](https://img.shields.io/badge/Meetful-6366F1?logoColor=white) **Meetful Startup Perks** | 1 month Meetful Premium free (no card required); 3 months free per team member for VC/accelerator-backed startups | Open to startups & builders; 3-month tier for funded teams | [Apply](https://meetful.com/perks) |
 
 ---
 
