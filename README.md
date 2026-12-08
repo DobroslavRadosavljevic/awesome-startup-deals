@@ -329,6 +329,7 @@ Visual collaboration and whiteboarding tools.
 | -------- | ----- | ----------- | ---- |
 | ![Miro](https://img.shields.io/badge/Miro-050038?logo=miro&logoColor=white) **Startup Program** | $1,000 in credits / $1,000 in credits (lifetime validity, Secret) | Startups less than 3 years old | [Apply](https://miro.com/startups/) |
 | ![Slab](https://img.shields.io/badge/Slab-111111?logoColor=white) **Slab Nonprofit & Education Discount Program** | Registered nonprofit organizations and accredited educational institutions receive free access to Slab's Startup Plan and 50% off the Business Plan to power collaborative documentation and knowledge sharing. | Registered nonprofit organizations; Accredited educational institutions | [Apply](https://slab.com/nonprofits-education) |
+| ![specgit](https://img.shields.io/badge/specgit-0F80C0?logoColor=white) **specgit for startups** | 100% off specgit Pro in Year 1 ($0/seat/mo) and 50% off in Year 2 ($4/seat/mo) for up to 100 seats ($14,400 value) via approved partners, or up to 50 seats ($7,200 value) direct with no investor required. Real-time collaboration rooms for GitHub docs, Canvas boards, and MCP agents. | New paying software/product startups under 5 years old, under $5M raised, active GitHub organization, company work email | [Apply](https://specgit.com/startups) |
 
 ### Customer Support
 
