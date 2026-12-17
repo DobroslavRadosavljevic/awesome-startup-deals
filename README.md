@@ -292,6 +292,7 @@ Email delivery, SMS, and communication APIs.
 
 | Provider | Offer | Eligibility | Link |
 | -------- | ----- | ----------- | ---- |
+| ![Autentify](https://img.shields.io/badge/Autentify-1769FF?logoColor=white) **Autentify for Startups** | 5,000 free email verifications (single checks, CSV lists and HTTP API), on top of the regular sign-up credits | Early-stage startups; new accounts; company email | [Apply](https://autentify.io/startups/) |
 | ![Brevo](https://img.shields.io/badge/Brevo-0695C2?logo=brevo&logoColor=white) **Startup Program** | Up to 75% discount via partner programs | Startups (discounts available through select partners) | [Apply](https://www.brevo.com/startups/) |
 | ![SendGrid](https://img.shields.io/badge/SendGrid-1A82E2?logo=sendgrid&logoColor=white) **Accelerate Program** | Pro 100k Plan (up to 100K emails/month, valued at $959/year) | Startups, accelerators, incubators, VCs | [Apply](https://gust.com/programs/accelerate-program) |
 | ![Twilio](https://img.shields.io/badge/Twilio-F22F46?logo=twilio&logoColor=white) **Startup Program** | $3,000 in credits, access to all APIs, technical support | Building communications solutions using Twilio APIs | [Apply](https://twilio.com/en-us/solutions/startups) |
