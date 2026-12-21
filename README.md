@@ -411,6 +411,7 @@ Platforms that aggregate multiple startup deals, discounts, and perks in one pla
 | Provider | Offer | Eligibility | Link |
 | -------- | ----- | ----------- | ---- |
 | ![Credit for Startups](https://img.shields.io/badge/Credit_for_Startups-000000?logoColor=white) **Credit for Startups** | 60+ startup credit and perk programs with eligibility, an access rating per program and a dated changelog | Free access | [Visit](https://creditforstartups.com/) |
+| ![DevDeals](https://img.shields.io/badge/DevDeals-000000?logoColor=white) **DevDeals** | Promo codes, student discounts and startup programs for about 100 AI and developer tools, each checked against the official page and dated | Free access, no signup | [Visit](https://devdeals.dev/) |
 | ![FounderPass](https://img.shields.io/badge/FounderPass-000000?logoColor=white) **FounderPass** | Over $3M in savings, 350+ verified deals | Free tier available, Premium and Lifetime plans | [Visit](https://www.founderpass.com/) |
 | ![Perq](https://img.shields.io/badge/Perq-000000?logoColor=white) **Perq** | Directory of 300+ verified free AI credits and startup perks, each with a source link and last-verified date; also an agent skill and MCP server | Free, no signup | [Visit](https://perq.sh/) |
 | ![SaaS Black Friday](https://img.shields.io/badge/SaaS_Black_Friday-000000?logoColor=white) **SaaS Black Friday** | Tracker of 240 SaaS & AI tool Black Friday/Cyber Monday deals; past offers labelled by year, 2026 deals verified as they go live | Free access, no signup | [Visit](https://saasblackfriday.online/) |
