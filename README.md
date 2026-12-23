@@ -378,6 +378,7 @@ No-code website creation and publishing platforms.
 
 | Provider | Offer | Eligibility | Link |
 | -------- | ----- | ----------- | ---- |
+| ![Founden](https://img.shields.io/badge/Founden-004BE6?logoColor=white) **Founden Members' Offer** | 20% off Max ($79.20 instead of $99/month) or Team ($199.20 instead of $249/month) for the first 12 months: AI that builds and runs the website, product, sign-in, payments and back office | Founders and startups in any country that never had a paid Founden plan; no code, no end date | [Apply](https://founden.ai/members?program=awesome-startup-deals) |
 | ![Framer](https://img.shields.io/badge/Framer-0055FF?logo=framer&logoColor=white) **Startup Program** | Free year of Startup Plan (worth $900) or Pro Plan | Pre-seed or seed stage, backed by approved partner, new users | [Apply](https://www.framer.com/startups/) |
 | ![Liite](https://img.shields.io/badge/Liite-E02424?logoColor=white) **Startup Offer** | 60% off yearly Pro and Business plans (website, link-in-bio page, HTML/PDF hosting, short links) | Founded less than 2 years ago, raised less than $1M in total, any country; checked by hand | [Apply](https://liite.co/startups) |
 | ![Webflow](https://img.shields.io/badge/Webflow-4353FF?logo=webflow&logoColor=white) **Startup Program** | 100% off CMS site plan for 1 year | Working with startup partner, fewer than 50 employees, raised less than $15M, new customers | [Apply](https://webflow.com/startups) |
